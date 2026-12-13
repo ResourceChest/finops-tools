@@ -71,6 +71,7 @@ FinOps combines systems, best practices, and culture to help organizations under
 - [Finala](https://github.com/similarweb/finala) - Open-source cloud resource scanner that detects wasteful and unused resources to help reduce unnecessary spending.
 - [Steampipe](https://github.com/turbot/steampipe) - Query cloud infrastructure, SaaS, and more using SQL to find unused resources, policy violations, and optimization opportunities.
 - [Cartography](https://github.com/cartography-cncf/cartography) - Python tool that maps infrastructure assets and relationships into a Neo4j graph database for security and cost analysis.
+- [FinOps Beacon](https://finopsbeacon.com/azure) - Reviews Azure VM sizing and unused disks, assigns findings to owners, and compares charges before and after a change.
 
 ## FinOps Frameworks and Learning
 
