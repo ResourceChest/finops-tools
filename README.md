@@ -31,13 +31,13 @@ FinOps combines systems, best practices, and culture to help organizations under
 
 - [Infracost](https://github.com/infracost/infracost) - Cloud cost estimates for Terraform in pull requests, shifting FinOps left into the development workflow.
 - [OpenCost](https://github.com/opencost/opencost) - CNCF incubating project for real-time cost monitoring of Kubernetes workloads and cloud costs.
-- [Komiser](https://github.com/tailwarden/komiser) - Open-source cloud environment inspector that analyzes cost, usage, security, and governance across AWS, GCP, Azure, and more.
+- [Komiser](https://github.com/mlabouardy/komiser) - Open-source cloud environment inspector that analyzes cost, usage, security, and governance across AWS, GCP, Azure, and more.
 - [Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian) - Rules engine for cloud security, cost optimization, and governance using declarative YAML policies.
 - [Vantage](https://www.vantage.sh) - Cloud cost transparency platform with detailed reporting, budget tracking, and optimization recommendations across providers.
 
 ## Kubernetes Cost Optimization
 
-- [Kubecost](https://github.com/kubecost/cost-analyzer-helm-chart) - Kubernetes cost monitoring and optimization platform providing real-time cost allocation and efficiency insights.
+- [Kubecost](https://github.com/kubecost/kubecost) - IBM-owned Kubernetes cost monitoring and optimization platform providing real-time cost allocation and efficiency insights.
 - [OpenCost](https://github.com/opencost/opencost) - Open-source, vendor-neutral cost monitoring for Kubernetes clusters with real-time visibility into spending.
 - [Karpenter](https://github.com/aws/karpenter-provider-aws) - Kubernetes node autoscaler built for flexibility, performance, and simplicity, optimizing compute costs on AWS.
 - [CAST AI](https://cast.ai) - Automated Kubernetes cost optimization platform that handles node scaling, spot instance management, and workload rightsizing.
@@ -47,7 +47,7 @@ FinOps combines systems, best practices, and culture to help organizations under
 
 - [Infracost](https://github.com/infracost/infracost) - Shows cloud cost estimates for Terraform and OpenTofu in pull requests, enabling cost-aware infrastructure changes.
 - [Spacelift](https://spacelift.io) - Infrastructure orchestration platform supporting Terraform, OpenTofu, Pulumi, and more, with built-in cost controls and policy enforcement.
-- [env0](https://www.env0.com) - Cloud governance platform that automates IaC deployment with policy-based controls, cost tracking, and self-service environments.
+- [env zero](https://www.envzero.com/) - Cloud governance platform that automates IaC deployment with policy-based controls, cost tracking, and self-service environments.
 - [Terragrunt](https://github.com/gruntwork-io/terragrunt) - Flexible orchestration tool for Terraform and OpenTofu that keeps configurations DRY and manageable at scale.
 
 ## Cloud Provider Native Tools
@@ -60,9 +60,9 @@ FinOps combines systems, best practices, and culture to help organizations under
 
 ## Multi-Cloud Cost Management
 
-- [Spot by NetApp](https://spot.io) - Cloud optimization platform that automates infrastructure management and cost reduction across providers.
-- [Apptio Cloudability](https://www.apptio.com/products/cloudability/) - Multi-cloud FinOps solution for cost visibility, anomaly detection, commitment optimization, and unit economics.
-- [CloudHealth by Broadcom](https://www.cloudhealthtech.com) - Cloud management platform for cost optimization, governance, and security across multi-cloud environments.
+- [Spot by Flexera](https://spot.io) - Cloud optimization platform that automates infrastructure management and cost reduction across providers.
+- [IBM Cloudability](https://www.ibm.com/products/cloudability) - Multi-cloud FinOps solution for cost visibility, anomaly detection, commitment optimization, and unit economics.
+- [CloudHealth by Broadcom](https://www.broadcom.com/products/software/finops/cloudhealth) - Cloud management platform for cost optimization, governance, and security across multi-cloud environments.
 - [Flexera One](https://www.flexera.com/flexera-one) - Unified IT asset management, FinOps, and SaaS management platform providing visibility and cost optimization across hybrid IT.
 
 ## Resource Optimization and Rightsizing
@@ -70,11 +70,12 @@ FinOps combines systems, best practices, and culture to help organizations under
 - [AWS Compute Optimizer](https://aws.amazon.com/compute-optimizer/) - Analyzes resource utilization and recommends optimal AWS resources to reduce costs and improve performance.
 - [Finala](https://github.com/similarweb/finala) - Open-source cloud resource scanner that detects wasteful and unused resources to help reduce unnecessary spending.
 - [Steampipe](https://github.com/turbot/steampipe) - Query cloud infrastructure, SaaS, and more using SQL to find unused resources, policy violations, and optimization opportunities.
-- [Cartography](https://github.com/lyft/cartography) - Python tool that maps infrastructure assets and relationships into a Neo4j graph database for security and cost analysis.
+- [Cartography](https://github.com/cartography-cncf/cartography) - Python tool that maps infrastructure assets and relationships into a Neo4j graph database for security and cost analysis.
 
 ## FinOps Frameworks and Learning
 
 - [FinOps Foundation](https://www.finops.org) - Official community and training hub for FinOps practitioners, offering certifications, events, and industry resources.
+- [FOCUS (FinOps Open Cost and Usage Specification)](https://focus.finops.org/) - Open standard that normalizes cost and usage billing data across cloud, SaaS, and other providers. Supported natively by AWS, Azure, Google Cloud, and Oracle Cloud exports.
 - [FinOps Framework](https://www.finops.org/framework/) - The official FinOps methodology covering principles, personas, phases, domains, and capabilities for managing cloud costs.
 - [Cloud FinOps (Book)](https://www.oreilly.com/library/view/cloud-finops-2nd/9781492098348/) - Collaborative, real-time guide to cloud financial management by J.R. Storment and Mike Fuller (O'Reilly).
 
